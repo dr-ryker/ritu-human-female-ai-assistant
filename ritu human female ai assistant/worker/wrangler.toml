@@ -1,0 +1,12 @@
+name = "ritu-ai"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[[kv_namespaces]]
+binding = "CHAT_MEMORY"
+id = "PUT_YOUR_KV_NAMESPACE_ID_HERE"
+
+[vars]
+GEMINI_MODEL = "gemini-2.0-flash"
+
+AUTH_KEY = "PUT_A_LONG_RANDOM_AUTH_KEY_HERE"

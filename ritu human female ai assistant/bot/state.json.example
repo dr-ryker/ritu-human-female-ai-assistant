@@ -1,0 +1,20 @@
+{
+  "last_seen_id": "mid.abcdefghijklmnopqrstuvwxyz",
+  "last_reply_at": 1705312255,
+  "used_excuses": [
+    "are, ekhon call e jawa jabe na. ammu kachei ase 😅"
+  ],
+  "threads": {
+    "10000yyyyyyyyyy": {
+      "last_seen_id": "mid.abcdefghijklmnopqrstuvwxyz",
+      "last_reply_at": 1705312255,
+      "send_times": [
+        1705312255
+      ],
+      "used_excuses": {
+        "are, ekhon call e jawa jabe na. ammu kachei ase 😅": 1705312255
+      },
+      "queue": []
+    }
+  }
+}
